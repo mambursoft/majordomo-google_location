@@ -1,0 +1,9 @@
+{
+  "name": "google_location",
+  "version": "1.0.0",
+  "title": "google_location",
+  "description": "MajorDoMo module: google_location",
+  "author": "mambursoft",
+  "license": "MIT",
+  "min_php": "7.3"
+}
